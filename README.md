@@ -1,4 +1,6 @@
-# Hey, I'm JP
+# Hello, I'm JP!
+
+
 
 I'm a junior full-stack dev from Lower Hutt. Before this I spent about 8 years on the hardware side of IT: repairing laptops at Uniway, doing call-outs for Geeks on Wheels, and most recently working as a technical engineer at Lenovo.
 
